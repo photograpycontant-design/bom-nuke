@@ -1,0 +1,2 @@
+# bom-nuke
+fromm claude
